@@ -1,0 +1,3 @@
+silver_rows 6215 silver_snapshot 3161322478997428194 bronze_snapshot 8467710440605663458
+%4|1797360338.287|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:9092/1: Broker: Coordinator load in progress: retrying
+2026-12-15T18:45:38.914225+00:00 sent 150

@@ -1,0 +1,9 @@
+{
+  "committed_before_kill": 75,
+  "first_offset_after_restart": 75,
+  "pause_seconds": 122.618085,
+  "elapsed_seconds": 277.31,
+  "active_seconds": 153.714,
+  "per_minute_including_pause": 32.45,
+  "per_minute_while_running": 58.55
+}

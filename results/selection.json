@@ -1,0 +1,602 @@
+[
+  {
+    "vacancy_id": 107278184,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107153687,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107149450,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107149123,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107147513,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107147322,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107134568,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107129305,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107109427,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107102859,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106987683,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106943584,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106859017,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106852284,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106850198,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106849183,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106845206,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106845164,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106843514,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106842332,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106836833,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106834699,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106831635,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106824205,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106638998,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106636698,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106629740,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106610591,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106608574,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106580487,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106579726,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106565687,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106558321,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106555428,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106550101,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106411767,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106395842,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106375587,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106363881,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106126493,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106125065,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106121300,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106119709,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106092365,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 106087682,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 105946287,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 105861524,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 105841003,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 105655286,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 105541038,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 104649112,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 104537825,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 104379423,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 104059180,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 104011014,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 103991214,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 103881923,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 103520854,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 91929401,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 91861607,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 91328815,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 77329465,
+    "published_at": "2024-09-14"
+  },
+  {
+    "vacancy_id": 107267574,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107266793,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107262957,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107261408,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107259253,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107259151,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107258587,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107257389,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107255024,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107250259,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107246803,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107238527,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107228686,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107228377,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107219755,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107090174,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107059882,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107046681,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107043043,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106664032,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106524265,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106523916,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106518310,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106483621,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106482361,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106479947,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106237368,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106233814,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106204081,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106126319,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106076716,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106073972,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 106037242,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 105896441,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 105890730,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 105834385,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 105829908,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 105792507,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 104578853,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 104576634,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 104571589,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 104571515,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 104570061,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 103936549,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 103907206,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 103413525,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 103239334,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 102375678,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 102181995,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 100599664,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 99730567,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 94774732,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 93660258,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 93100044,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 78051707,
+    "published_at": "2024-09-13"
+  },
+  {
+    "vacancy_id": 107219493,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107218839,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107216878,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107215036,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107213227,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107212991,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107212898,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107212755,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107212740,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107212391,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107211419,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107208346,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107207249,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107206927,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107206900,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107206468,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107206119,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107205735,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107204952,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107204407,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107200613,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107196541,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107191861,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107191811,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107190885,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107190033,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107188543,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107188411,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107188096,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107185055,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107184244,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107182978,
+    "published_at": "2024-09-12"
+  },
+  {
+    "vacancy_id": 107181506,
+    "published_at": "2024-09-12"
+  }
+]

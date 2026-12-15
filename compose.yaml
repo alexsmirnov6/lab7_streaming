@@ -1,0 +1,52 @@
+name: lab7-streaming
+x-app: &app
+  image: lab7-streaming:1
+  build: .
+  environment:
+    S3_ENDPOINT: http://rustfs:9000
+    AWS_ACCESS_KEY_ID: lab6-access
+    AWS_SECRET_ACCESS_KEY: lab6-local-secret
+    AWS_DEFAULT_REGION: us-east-1
+  volumes:
+    - ../lab6/state:/app/state
+    - ./state:/stream/state
+    - ./results:/stream/results
+  networks: [default, lake]
+services:
+  kafka:
+    image: confluentinc/cp-kafka:7.6.1
+    environment:
+      CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+    volumes: [kafka-data:/var/lib/kafka/data]
+    healthcheck:
+      test: ["CMD", "kafka-topics", "--bootstrap-server", "localhost:9092", "--list"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  backend:
+    <<: *app
+    command: [backend.py]
+  decision:
+    <<: *app
+    command: [decision.py]
+  sink:
+    <<: *app
+    command: [sink.py]
+  producer:
+    <<: *app
+    command: [producer.py]
+networks:
+  lake:
+    external: true
+    name: lab6-lakehouse_default
+volumes:
+  kafka-data:

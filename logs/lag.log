@@ -1,0 +1,22 @@
+running
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+devops-decision vacancies       0          21              150             129             rdkafka-eb111ecd-bec6-4d1d-becc-946a44ed5651 /172.28.0.5     rdkafka
+
+paused
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+devops-decision vacancies       0          75              150             75              rdkafka-eb111ecd-bec6-4d1d-becc-946a44ed5651 /172.28.0.5     rdkafka
+
+before restart
+
+Consumer group 'devops-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+devops-decision vacancies       0          75              150             75              -               -               -
+
+finished
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+devops-decision vacancies       0          150             150             0               rdkafka-4dff4714-b697-47b1-8a8f-667414b25497 /172.28.0.5     rdkafka
+
